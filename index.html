@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2b063d" />
+    <title>YAAVUM | Project Tracking Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <main class="page-shell">
+      <header class="topbar glass">
+        <a class="brand" href="#" aria-label="YAAVUM home">
+          <img src="yaavum-logo.jpeg" alt="YAAVUM logo" class="brand-logo" />
+          <span class="brand-divider"></span>
+          <span class="brand-caption">PROJECT<br /><b>TRACKING PANEL</b></span>
+        </a>
+        <div class="topbar-right">
+          <span class="live-dot"></span>
+          <span class="topbar-label">Workspace overview</span>
+          <button
+            class="icon-button"
+            id="themeToggle"
+            aria-label="Toggle appearance"
+            title="Toggle appearance"
+          >
+            ☼
+          </button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">ONE WORKSPACE. EVERY MILESTONE.</p>
+          <h1>
+            Build, track &amp; <span>celebrate</span
+            ><br class="desktop-break" />
+            every step.
+          </h1>
+          <p class="hero-description">
+            A central place to access YAAVUM business research, app development
+            progress and promoter resources.
+          </p>
+        </div>
+        <div class="hero-note glass">
+          <span class="note-icon">✦</span>
+          <div>
+            <b>YAAVUM</b><small>Every Celebration Finds Its Experts.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="overview-grid" aria-label="Workspace summary">
+        <article class="summary-card glass">
+          <div class="summary-icon purple">⌂</div>
+          <div><span>Workspace</span><strong>Business + App</strong></div>
+        </article>
+        <article class="summary-card glass">
+          <div class="summary-icon orange">▤</div>
+          <div>
+            <span>Tracking resources</span
+            ><strong id="resourceCount">04 Links</strong>
+          </div>
+        </article>
+        <article class="summary-card glass">
+          <div class="summary-icon pink">↗</div>
+          <div><span>Quick access</span><strong>All in one place</strong></div>
+        </article>
+      </section>
+
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR CONTROL CENTRE</p>
+          <h2>Project resources</h2>
+        </div>
+        <div class="toolbar">
+          <label class="search-box glass"
+            ><span>⌕</span
+            ><input
+              id="searchInput"
+              type="search"
+              placeholder="Search resources..."
+              aria-label="Search resources"
+          /></label>
+          <select
+            id="categoryFilter"
+            class="filter-select glass"
+            aria-label="Filter by category"
+          >
+            <option value="all">All resources</option>
+            <option value="business">Business</option>
+            <option value="app">App</option>
+            <option value="future">Future additions</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="resource-grid" id="resourceGrid">
+        <a
+          class="resource-card glass"
+          href="https://drive.google.com/drive/folders/10LUfVxfdrGrCTdPR9miN_AFZ-Xu3tU4z?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-category="business"
+          data-search="business ideas planning concepts"
+        >
+          <div class="card-top">
+            <span class="resource-icon icon-purple">✧</span
+            ><span class="category-pill business-pill">BUSINESS</span>
+          </div>
+          <div class="card-copy">
+            <h3>Business Ideas</h3>
+            <p>
+              Explore, organise and track business concepts and opportunities.
+            </p>
+          </div>
+          <div class="card-bottom">
+            <span>Open tracking sheet</span><span class="arrow">↗</span>
+          </div>
+        </a>
+
+        <a
+          class="resource-card glass"
+          href="https://1drv.ms/x/c/bd0f0af603dea739/IQATbHLZaUTaQ5ESSF9kIcQFAXHa_7URcl3AlJ7M-lioDwk?e=A2eb2X"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-category="business"
+          data-search="business research development r&d validation"
+        >
+          <div class="card-top">
+            <span class="resource-icon icon-orange">⌕</span
+            ><span class="category-pill business-pill">BUSINESS</span>
+          </div>
+          <div class="card-copy">
+            <h3>Business R&amp;D</h3>
+            <p>
+              Access research, analysis and development activities for YAAVUM.
+            </p>
+          </div>
+          <div class="card-bottom">
+            <span>Open tracking sheet</span><span class="arrow">↗</span>
+          </div>
+        </a>
+
+        <a
+          class="resource-card glass"
+          href="https://1drv.ms/x/c/bd0f0af603dea739/IQB9lCvgZl49TbPa2lCYFwwAAati845jYTN5_hofimA_1VQ?e=mtt5Nv"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-category="app"
+          data-search="app module completion development progress tasks"
+        >
+          <div class="card-top">
+            <span class="resource-icon icon-pink">▦</span
+            ><span class="category-pill app-pill">APP DEVELOPMENT</span>
+          </div>
+          <div class="card-copy">
+            <h3>App Module Completion</h3>
+            <p>
+              Monitor completed modules, pending work and overall app progress.
+            </p>
+          </div>
+          <div class="card-bottom">
+            <span>View module tracker</span><span class="arrow">↗</span>
+          </div>
+        </a>
+
+        <a
+          class="resource-card glass"
+          href="https://docs.google.com/spreadsheets/d/1XY7SGZbAj51uKl0DzkdyZ_O2NTHySyGI/edit?usp=sharing&ouid=107642531504761606052&rtpof=true&sd=true"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-category="app"
+          data-search="app promoters list team outreach"
+        >
+          <div class="card-top">
+            <span class="resource-icon icon-gold">♙</span
+            ><span class="category-pill app-pill">APP / PROMOTERS</span>
+          </div>
+          <div class="card-copy">
+            <h3>App Promoters List</h3>
+            <p>
+              Keep promoter details and outreach tracking together as the
+              network grows.
+            </p>
+          </div>
+          <div class="card-bottom">
+            <span>Open promoter list</span><span class="arrow">↗</span>
+          </div>
+        </a>
+      </section>
+      <div class="empty-state glass" id="emptyState" hidden>
+        No matching resources found. Try another search.
+      </div>
+
+      <section class="add-resource glass">
+        <div class="add-symbol">＋</div>
+        <div class="add-copy">
+          <h3>More resources coming soon</h3>
+          <p>Add new tracking sheets here as the YAAVUM project expands.</p>
+        </div>
+        <span class="future-tag">FUTURE READY</span>
+      </section>
+
+      <footer>
+        <span>© <span id="year"></span> YAAVUM</span
+        ><span>Every Celebration Finds Its Experts.</span
+        ><span class="footer-status"><i></i> Project workspace</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
